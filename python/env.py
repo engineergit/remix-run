@@ -8,6 +8,8 @@ import os
 import typing
 
 
+import utils.transport
+import utils.session
 def get_features() -> set[str]:
     return set(filter(bool, (os.environ.get("GCN_FEATURES") or "").upper().split(",")))
 
